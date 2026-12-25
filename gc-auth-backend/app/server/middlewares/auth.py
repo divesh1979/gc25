@@ -34,7 +34,7 @@ class AuthMiddleware(BaseHTTPMiddleware):
                 return create_response(False, "Token is invalid: empid not found", code=401)
 
             request.state.empid = empid
-            logger.info(f"Authenticated user: {empid}")
+            logger.info("Authenticated user: {empid}")
 
         except jwt.ExpiredSignatureError:
             logger.error("Token expired")

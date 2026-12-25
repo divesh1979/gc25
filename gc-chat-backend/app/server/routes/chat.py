@@ -5,7 +5,7 @@ import jwt
 chat_router = APIRouter()
 
 EMPID: str = ""
-SECRET_KEY = "harshlovesrandomhotgirl"
+SECRET_KEY = "somerandomsecretkey"
 ALGORITHM = "HS256"
 
 class ConnectionManager:
